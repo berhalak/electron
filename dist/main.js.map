@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": ["../main.ts"],
+  "sourcesContent": ["console.log(\"Hello from main.ts\");\n\ndocument.getElementById(\"app\")!.innerHTML = `\n  <h1>Electron with esbuild!</h1>\n  <p>This is the main process.</p>\n`;"],
+  "mappings": ";;;AAAA,QAAQ,IAAI,oBAAoB;AAEhC,SAAS,eAAe,KAAK,EAAG,YAAY;AAAA;AAAA;AAAA;",
+  "names": []
+}
